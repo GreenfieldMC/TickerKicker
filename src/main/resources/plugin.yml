@@ -1,0 +1,6 @@
+name: TickerKicker
+version: '${project.version}'
+main: com.njdaeger.tickerkicker.TickerKicker
+api-version: 1.21
+authors: [ NJDaeger ]
+description: Remove those pesky tickers

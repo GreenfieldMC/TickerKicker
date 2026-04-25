@@ -1,0 +1,12 @@
+disallowTicksFor:
+  - "minecraft:shulker_box"
+  - "minecraft:mob_spawner"
+  - "minecraft:beehive"
+  - "minecraft:furnace"
+  - "minecraft:blast_furnace"
+  - "minecraft:smoker"
+  - "minecraft:hopper"
+  - "minecraft:chiseled_bookshelf"
+  - "minecraft:brushable_block"
+enableExcessiveTickLogging: true
+excessiveTickThreshold: 1000
